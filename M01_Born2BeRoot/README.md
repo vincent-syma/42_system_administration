@@ -1,7 +1,4 @@
-# M01: Born2BeRoot
-
-*This project has been created as part of the 42 curriculum by ssucha (vincent_syma).*
-
+# 42_M01: Born2BeRoot
 
 ## Table of Contents
 - [Project description](#project-description)
@@ -23,7 +20,7 @@ ___
 
 ## Project description
 
-**Goal of this project:** set up a server using a VirtualBox.
+**Goal of this 42 project:** set up a server using a VirtualBox.
 
 ## Project parts - Theory and Checks
 ### Virtual Machine
@@ -200,3 +197,15 @@ ssh root@localhost -p 4242			# try to connect as root (should not work)
 	- Fail2Ban
 
 - http://127.0.0.1:8080 - *works only when VM started*
+
+---
+
+## 👤 Author
+
+**Simona Sucha**
+*(also known as ssucha or vincent_syma)* <br>
+Python & C · Developer, Software Tester · 42 student
+
+🖥️ GitHub: https://github.com/vincent-syma/ <br>
+🔗 LinkedIn: https://www.linkedin.com/in/simona-such%C3%A1-5a1b1928b <br>
+✉️ Email: vincent.f.syma@email.cz <br>
